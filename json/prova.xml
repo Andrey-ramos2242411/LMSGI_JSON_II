@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE botiga SYSTEM "prova.dtd">
+<botiga nom="PEStore" moneda="EUR">
+
+<!-- Producte 1 -->
+<producte codi="P001" estat="actiu">
+<nom>Sony PlayStation 5</nom>
+<marca>Sony</marca>
+<model>Digital</model>
+<descripcio>consola potente con gráficos 4K y cargas rápidas</descripcio>
+<preu>489</preu>
+<iva>21</iva>
+<categoria>Consola de videojuegos</categoria>
+<disponibilitat>STOCK</disponibilitat>
+<valoracio>4.8</valoracio>
+<imatge>https://media.direct.playstation.com/is/image/psdglobal/PS5-Digital-Slim-Minor-Whatsinthebox-EU-V2?$InTheBox_Mobile$</imatge>
+</producte>
+
+
+<!-- Producte 2 -->
+<producte codi="P002" estat="actiu">
+<nom>Xbox Series S</nom>
+<marca>Microsoft</marca>
+<model>Series</model>
+<descripcio>consola compacta y totalmente digital</descripcio>
+<preu>255.99</preu>
+<iva>25</iva>
+<categoria>Consola de videojuegos</categoria>
+<disponibilitat>STOCK</disponibilitat>
+<valoracio>4.7</valoracio>
+<imatge>https://cms-assets.xboxservices.com/assets/bf/b0/bfb06f23-4c87-4c58-b4d9-ed25d3a739b9.png?n=389964_Hero-Gallery-0_A1_857x676.png</imatge>
+</producte>
+
+
+</botiga>
