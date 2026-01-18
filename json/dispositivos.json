@@ -1,0 +1,63 @@
+{
+  "dispositivos": {
+    "cantidad": 4,
+    "lista": [
+      {
+        "tipo": "computadora",
+        "nombre": "Matebook",
+        "empresa": "Huawei",
+        "pulgadas": 13,
+        "en_stock": true,
+        "precio": {
+          "moneda": "€",
+          "valor": 780
+        },
+        "informacion_interna": "C:\\Documents\\files\\matebook.json"
+      },
+      {
+        "tipo": "computadora",
+        "nombre": "Titan",
+        "empresa": "Slimbook",
+        "pulgadas": 15.6,
+        "en_stock": true,
+        "precio": {
+          "moneda": "$",
+          "valor": 1949
+        },
+        "eslogan": [
+          "Slimbook Titan: Desata el poder en cada píxel",
+          "Slimbook Titan: Rendimiento Potente"
+        ]
+      },
+      {
+        "tipo": "tablet",
+        "nombre": "Matepad",
+        "empresa": "Huawei",
+        "pulgadas": 10.4,
+        "en_stock": false,
+        "precio": {
+          "moneda": "€",
+          "valor": null
+        },
+        "caracteristicas": []
+      },
+      {
+        "tipo": "smartphone",
+        "nombre": "P50 Pocket",
+        "empresa": "Huawei",
+        "pulgadas": 9,
+        "en_stock": true,
+        "precio": {
+          "moneda": "€",
+          "valor": 999,
+          "descuento": "3%"
+        }
+      }
+    ]
+  },
+  "caracteristicas": [
+    "Batería de 5000mAh",
+    "Super AMOLED Plus",
+    "USB-C"
+  ]
+}

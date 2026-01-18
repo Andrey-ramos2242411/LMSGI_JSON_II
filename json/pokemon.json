@@ -1,0 +1,78 @@
+{
+  "pokemons": [
+    {
+      "id": 133,
+      "nombre": "Eevee",
+      "tipos": ["Normal"],
+      "peso": "6.5 kg",
+      "altura": "0.3 m",
+      "estadisticas": {
+        "velocidad": 3,
+        "fortaleza": 2,
+        "precision": 4,
+        "resistencia": 3
+      },
+      "movimientos": [
+        {
+          "nom": "Placaje",
+          "descripció": "Un ataque físico que embiste al objetivo.",
+          "potència": 40,
+          "contacte": true
+        },
+        {
+          "nom": "Refuerzo",
+          "descripció": "Aumenta la potencia del movimiento del aliado.",
+          "potència": 0,
+          "contacte": false
+        }
+      ],
+      "imatge": "https://images2.wikidexcdn.net/mwuploads/wikidex/thumb/f/f2/latest/20150621181400/Eevee.png/975px-Eevee.png?20150621181400",
+      "evolucions": [
+        {
+          "pokemon_id": 134,
+          "metode": "Piedra Agua",
+          "nivell": null
+        },
+        {
+          "pokemon_id": 135,
+          "metode": "Piedra Trueno",
+          "nivell": null
+        },
+        {
+          "pokemon_id": 136,
+          "metode": "Piedra Fuego",
+          "nivell": null
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "nombre": "Snorlax",
+      "tipos": ["Normal"],
+      "peso": "460.0 kg",
+      "altura": "2.1 m",
+      "estadisticas": {
+        "velocidad": 1,
+        "fortaleza": 5,
+        "precision": 3,
+        "resistencia": 5
+      },
+      "movimientos": [
+        {
+          "nom": "Cuerpo Pesado",
+          "descripció": "El usuario choca contra el objetivo con su cuerpo.",
+          "potència": 0,
+          "contacte": true
+        },
+        {
+          "nom": "Descanso",
+          "descripció": "El usuario se duerme durante dos turnos para curarse.",
+          "potència": 0,
+          "contacte": false
+        }
+      ],
+      "imatge": "https://images2.wikidexcdn.net/mwuploads/wikidex/thumb/0/0b/latest/20160904204605/Snorlax.png/300px-Snorlax.png",
+      "evolucions": []
+    }
+  ]
+}

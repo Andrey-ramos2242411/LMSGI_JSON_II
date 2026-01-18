@@ -1,0 +1,22 @@
+<!ELEMENT botiga (producte+)>
+<!ATTLIST botiga
+    nom CDATA #REQUIRED
+    moneda CDATA #REQUIRED
+>
+
+<!ELEMENT producte (nom, marca, model, descripcio, preu, iva, categoria, disponibilitat, valoracio, imatge)>
+<!ATTLIST producte
+    codi CDATA #REQUIRED
+    estat (actiu|inactiu) "actiu"
+>
+
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT marca (#PCDATA)>
+<!ELEMENT model (#PCDATA)>
+<!ELEMENT descripcio (#PCDATA)>
+<!ELEMENT preu (#PCDATA)>
+<!ELEMENT iva (#PCDATA)>
+<!ELEMENT categoria (#PCDATA)>
+<!ELEMENT disponibilitat (#PCDATA)>
+<!ELEMENT valoracio (#PCDATA)>
+<!ELEMENT imatge (#PCDATA)>
